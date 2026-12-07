@@ -209,9 +209,6 @@
     <string name="settings_hide_home_apps_desc">Ana ekrana, klasörlerine veya dock\'a yerleştirilen uygulamalar listeden çıkar. Arama yine de bulur.</string>
     <string name="settings_drawer_open_top">Her zaman en üstte aç</string>
     <string name="settings_backup">Yedekleme</string>
-    <string name="settings_double_tap_lock">Ekranı kilitlemek için iki kez dokunun</string>
-    <string name="settings_double_tap_lock_grant">Erişilebilirlik izni ver</string>
-    <string name="settings_double_tap_lock_grant_desc">Kilitleme için erişilebilirlik hizmeti gerekir; bu hizmet yalnızca ekranı kilitlemek için kullanılır</string>
     <string name="settings_updates">Güncellemeler</string>
     <string name="settings_updates_check">Güncellemeleri kontrol et</string>
     <string name="settings_updates_check_desc">GitHub\'daki sürümler sayfasını tarayıcınızda açar</string>

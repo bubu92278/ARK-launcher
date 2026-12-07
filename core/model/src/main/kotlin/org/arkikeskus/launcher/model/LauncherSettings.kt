@@ -201,8 +201,6 @@ data class LauncherSettings(
      *  filling the span edge to edge (a Telegram request after 0.9.7, opt-in; Launcher3's widget padding). */
     val widgetEdgesAlignWithIcons: Boolean = false,
     val notificationWidgetCountStyle: String = COUNT_NUMBER,
-    /** Double-tap on empty home-screen space locks the screen (needs the lock accessibility service). */
-    val doubleTapToLock: Boolean = false,
     /** Play [lockSoundUri] when the phone locks and [unlockSoundUri] when it unlocks. */
     val lockSoundsEnabled: Boolean = false,
     /** The sound picked for locking (a content URI; "" = none). Kept on this phone only. */

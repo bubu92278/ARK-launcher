@@ -138,9 +138,6 @@
     <string name="status_wifi_band_24">2,4</string>
     <string name="status_wifi_band_5">5</string>
     <string name="status_wifi_band_6">6</string>
-    <string name="lock_service_label">ARK-Launcher: ekran kilidi</string>
-    <string name="lock_service_description">Yalnızca ana ekrandaki boş bir alana iki kez dokunduğunuzda ekranı kilitlemek için kullanılır. Hizmet, ekran içeriğini okumaz ve erişilebilirlik etkinliklerini almaz.</string>
-    <string name="double_tap_lock_needs_service">Ekran kilidi için erişilebilirlik izni gerekir — Ayarlar ▸ Hareketler bölümünden izin verin</string>
     <string name="widget_picker_close">Widget seçiciyi kapat</string>
     <string name="widget_picker_hint">Bir önizlemeyi ana ekranınıza sürükleyin veya Ekle\'ye dokunun.</string>
     <string name="widget_picker_load_failed">Widget\'lar yüklenemedi. Seçiciyi kapatıp tekrar deneyin.</string>

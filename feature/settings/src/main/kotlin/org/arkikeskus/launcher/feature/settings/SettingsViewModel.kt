@@ -246,7 +246,6 @@ internal class SettingsViewModel @Inject constructor(
     override fun setPageSwitchSpeed(speed: String) = update { repository.setPageSwitchSpeed(speed) }
 
     override fun setDesktopLocked(value: Boolean) = update { repository.setDesktopLocked(value) }
-    override fun setDoubleTapToLock(value: Boolean) = update { repository.setDoubleTapToLock(value) }
     override fun setLockSoundsEnabled(value: Boolean) = update { repository.setLockSoundsEnabled(value) }
     override fun setLockSound(slot: SoundSlot, uri: String) = update {
         if (slot == SoundSlot.Lock) repository.setLockSoundUri(uri) else repository.setUnlockSoundUri(uri)

@@ -138,9 +138,6 @@
     <string name="status_wifi_band_24">2,4</string>
     <string name="status_wifi_band_5">5</string>
     <string name="status_wifi_band_6">6</string>
-    <string name="lock_service_label">ARK-Launcher: blokada ekranu</string>
-    <string name="lock_service_description">Służy wyłącznie do blokowania ekranu, gdy dwukrotnie dotkniesz pustego miejsca na ekranie głównym. Usługa nie odczytuje zawartości ekranu ani nie odbiera zdarzeń ułatwień dostępu.</string>
-    <string name="double_tap_lock_needs_service">Blokada ekranu wymaga uprawnienia ułatwień dostępu — przyznaj je w sekcji Ustawienia ▸ Gesty</string>
     <string name="widget_picker_close">Zamknij wybór widżetów</string>
     <string name="widget_picker_hint">Przeciągnij podgląd na ekran główny lub dotknij „Dodaj”.</string>
     <string name="widget_picker_load_failed">Nie udało się wczytać widżetów. Zamknij okno wyboru i spróbuj ponownie.</string>

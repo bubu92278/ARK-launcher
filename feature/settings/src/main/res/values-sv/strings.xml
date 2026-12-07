@@ -209,9 +209,6 @@
     <string name="settings_hide_home_apps_desc">Appar som lagts på startskärmen, i dess mappar eller i docken lämnar listan. Sökningen hittar dem fortfarande.</string>
     <string name="settings_drawer_open_top">Öppna alltid högst upp</string>
     <string name="settings_backup">Säkerhetskopiering</string>
-    <string name="settings_double_tap_lock">Tryck två gånger för att låsa skärmen</string>
-    <string name="settings_double_tap_lock_grant">Ge tillgänglighetsbehörighet</string>
-    <string name="settings_double_tap_lock_grant_desc">Låsningen kräver tillgänglighetstjänsten, som bara används för att låsa skärmen</string>
     <string name="settings_updates">Uppdateringar</string>
     <string name="settings_updates_check">Sök efter uppdateringar</string>
     <string name="settings_updates_check_desc">Öppnar sidan med versioner på GitHub i webbläsaren</string>

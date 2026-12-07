@@ -71,7 +71,7 @@ object HomeProfileKeys {
     val SHARED: Set<String> = setOf(
         // Gestures and their feel.
         "swipe_up_drawer", "swipe_down_notif", "folder_swipe_first_app", "long_press_scale", "icon_swipe_distance",
-        "page_switch_speed", "infinite_scroll", "wallpaper_scroll", "double_tap_lock",
+        "page_switch_speed", "infinite_scroll", "wallpaper_scroll",
         // Sounds, charging, the private space.
         "lock_sounds_enabled", "lock_sound_uri", "unlock_sound_uri", "charging_animation",
         "hide_private_space_locked",

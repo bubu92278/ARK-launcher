@@ -798,7 +798,6 @@ private fun HomeScreenOfProfile(
                         ),
                 )
             }
-            val lockNeedsServiceMsg = stringResource(R.string.double_tap_lock_needs_service)
             WallpaperLabels(gridInk, auto) { Workspace(
                 profiles = profiles,
                 onSwitchProfile = { viewModel.switchFromHome(profile, it) },
@@ -848,17 +847,6 @@ private fun HomeScreenOfProfile(
                 onCreateFolder = { target, dropped -> viewModel.createFolder(target, dropped, defaultFolderName, profile) },
                 onAddToFolder = { app, folderId -> viewModel.addToFolder(app, folderId, profile) },
                 onEmptyAreaMenu = { anchor, above -> homeOptions = anchor to above },
-                onEmptyAreaDoubleTap = {
-                    // `settings` is this composition's value; Workspace reads the latest lambda via
-                    // rememberUpdatedState, so a toggled setting takes effect without a restart.
-                    if (settings.doubleTapToLock && !LockAccessibilityService.lock()) {
-                        android.widget.Toast.makeText(
-                            context,
-                            lockNeedsServiceMsg,
-                            android.widget.Toast.LENGTH_SHORT,
-                        ).show()
-                    }
-                },
                 onRemoveWidget = { rowId, appWidgetId ->
                     // The row first, and the host id only once it has gone: a row that stays (the profile was
                     // switched meanwhile) keeps its widget. A built-in widget has no host id to free

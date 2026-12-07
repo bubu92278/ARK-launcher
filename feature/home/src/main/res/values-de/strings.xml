@@ -138,9 +138,6 @@
     <string name="status_wifi_band_24">2,4</string>
     <string name="status_wifi_band_5">5</string>
     <string name="status_wifi_band_6">6</string>
-    <string name="lock_service_label">ARK-Launcher: Bildschirm sperren</string>
-    <string name="lock_service_description">Wird nur verwendet, um den Bildschirm zu sperren, wenn du auf eine freie Stelle des Startbildschirms doppeltippst. Der Dienst liest keine Bildschirminhalte und empfängt keine Ereignisse der Bedienungshilfen.</string>
-    <string name="double_tap_lock_needs_service">Zum Sperren des Bildschirms wird die Berechtigung für Bedienungshilfen benötigt – erteile sie unter Einstellungen ▸ Gesten</string>
     <string name="widget_picker_close">Widget-Auswahl schließen</string>
     <string name="widget_picker_hint">Ziehe eine Vorschau auf deinen Startbildschirm oder tippe auf „Hinzufügen“.</string>
     <string name="widget_picker_load_failed">Widgets konnten nicht geladen werden. Schließe die Auswahl und versuche es noch einmal.</string>

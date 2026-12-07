@@ -209,9 +209,6 @@
     <string name="settings_hide_home_apps_desc">Apps auf dem Startbildschirm, in seinen Ordnern oder im Dock verschwinden aus der Liste. Die Suche findet sie weiterhin.</string>
     <string name="settings_drawer_open_top">Immer oben öffnen</string>
     <string name="settings_backup">Sicherung</string>
-    <string name="settings_double_tap_lock">Zum Sperren des Bildschirms doppeltippen</string>
-    <string name="settings_double_tap_lock_grant">Berechtigung für Bedienungshilfen erteilen</string>
-    <string name="settings_double_tap_lock_grant_desc">Zum Sperren ist ein Bedienungshilfen-Dienst nötig, der nur den Bildschirm sperrt</string>
     <string name="settings_updates">Updates</string>
     <string name="settings_updates_check">Nach Updates suchen</string>
     <string name="settings_updates_check_desc">Öffnet die Release-Seite auf GitHub in deinem Browser</string>

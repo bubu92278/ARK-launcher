@@ -215,9 +215,6 @@
     <string name="settings_hide_home_apps_desc">Приложения, размещённые на главном экране, в его папках или в док-панели, исчезают из списка. Поиск по-прежнему их находит.</string>
     <string name="settings_drawer_open_top">Всегда открывать с начала списка</string>
     <string name="settings_backup">Резервное копирование</string>
-    <string name="settings_double_tap_lock">Блокировка экрана двойным нажатием</string>
-    <string name="settings_double_tap_lock_grant">Разрешить доступ к специальным возможностям</string>
-    <string name="settings_double_tap_lock_grant_desc">Для блокировки нужен сервис специальных возможностей, который используется только для блокировки экрана</string>
     <string name="settings_updates">Обновления</string>
     <string name="settings_updates_check">Проверить обновления</string>
     <string name="settings_updates_check_desc">Открывает страницу релизов на GitHub в браузере</string>

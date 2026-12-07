@@ -202,7 +202,6 @@ class SettingsRepository @Inject constructor(
             widgetEdgesAlignWithIcons = p[Keys.WIDGET_INSET_LIKE_ICONS] ?: false,
             notificationWidgetCountStyle = (p[Keys.NOTIF_WIDGET_COUNT_STYLE] ?: LauncherSettings.COUNT_NUMBER)
                 .let { if (it == LauncherSettings.COUNT_DOT || it == LauncherSettings.COUNT_NONE) it else LauncherSettings.COUNT_NUMBER },
-            doubleTapToLock = p[Keys.DOUBLE_TAP_LOCK] ?: false,
             lockSoundsEnabled = p[Keys.LOCK_SOUNDS_ENABLED] ?: false,
             lockSoundUri = p[Keys.LOCK_SOUND_URI].orEmpty(),
             unlockSoundUri = p[Keys.UNLOCK_SOUND_URI].orEmpty(),
@@ -357,8 +356,6 @@ class SettingsRepository @Inject constructor(
             listOf(person.key, person.name, person.lookupUri, person.number, person.photoUri)
                 .joinToString("\t") { it.replace(SEPARATORS, " ") }
         }
-
-    suspend fun setDoubleTapToLock(value: Boolean) = edit { it[Keys.DOUBLE_TAP_LOCK] = value }
     suspend fun setLockSoundsEnabled(value: Boolean) = edit { it[Keys.LOCK_SOUNDS_ENABLED] = value }
     suspend fun setLockSoundUri(uri: String) = edit { it[Keys.LOCK_SOUND_URI] = uri }
     suspend fun setUnlockSoundUri(uri: String) = edit { it[Keys.UNLOCK_SOUND_URI] = uri }
@@ -1140,7 +1137,6 @@ class SettingsRepository @Inject constructor(
         val LEFT_SWIPE_APP_KEY = stringPreferencesKey("left_swipe_app_key")
         val WEATHER_APP_KEY = stringPreferencesKey("weather_app_key")
         val DESKTOP_LOCKED = booleanPreferencesKey("desktop_locked")
-        val DOUBLE_TAP_LOCK = booleanPreferencesKey("double_tap_lock")
         val LOCK_SOUNDS_ENABLED = booleanPreferencesKey("lock_sounds_enabled")
         val LOCK_SOUND_URI = stringPreferencesKey("lock_sound_uri")
         val UNLOCK_SOUND_URI = stringPreferencesKey("unlock_sound_uri")
@@ -1277,7 +1273,7 @@ class SettingsRepository @Inject constructor(
             "show_dock_labels", "show_home_labels", "show_drawer_labels", "show_page_indicator",
             "show_notif_dots", "notif_dot_count", "use_themed_icons", "search_contacts", "search_hidden_apps",
             "desktop_locked", "show_frequent_apps", "drawer_opens_at_top", "drawer_search_at_bottom", "count_system_usage", "show_status_bar",
-            "show_weather", "hide_system_status_bar", "double_tap_lock", "widget_tonal_background",
+            "show_weather", "hide_system_status_bar", "widget_tonal_background",
             "two_line_home_labels", "two_line_drawer_labels", "people_batch_enabled", "people_show_apps",
             "network_place_names", "infinite_scroll", "lock_sounds_enabled", "sort_drawer_folders",
             "show_home_folder_names", "show_drawer_folder_names", "mix_drawer_folders", "blur_behind_drawer",

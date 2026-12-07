@@ -138,9 +138,6 @@
     <string name="status_wifi_band_24">2,4</string>
     <string name="status_wifi_band_5">5</string>
     <string name="status_wifi_band_6">6</string>
-    <string name="lock_service_label">ARK-Launcher : verrouillage de l\'écran</string>
-    <string name="lock_service_description">Utilisé uniquement pour verrouiller l\'écran lorsque vous appuyez deux fois sur un espace vide de l\'écran d\'accueil. Ce service ne lit pas le contenu de l\'écran et ne reçoit aucun événement d\'accessibilité.</string>
-    <string name="double_tap_lock_needs_service">Le verrouillage de l\'écran nécessite l\'autorisation d\'accessibilité — accordez-la dans Paramètres ▸ Gestes</string>
     <string name="widget_picker_close">Fermer le sélecteur de widgets</string>
     <string name="widget_picker_hint">Faites glisser un aperçu sur votre écran d\'accueil ou appuyez sur Ajouter.</string>
     <string name="widget_picker_load_failed">Impossible de charger les widgets. Fermez le sélecteur et réessayez.</string>

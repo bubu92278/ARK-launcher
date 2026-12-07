@@ -275,7 +275,7 @@ class ProfilesSectionTest {
         "I4" to listOf("font_family"), "I5" to listOf("use_themed_icons"), "I6" to listOf("theme_all_icons"),
         "I7" to listOf("icon_pack_package"), "I8" to listOf("icon_shape"),
         "G1" to listOf("swipe_up_drawer"), "G2" to listOf("swipe_down_notif"), "G3" to listOf("folder_swipe_first_app"),
-        "G4" to listOf("left_swipe_app_key"), "G5" to listOf("double_tap_lock"), "G5a" to emptyList(),
+        "G4" to listOf("left_swipe_app_key"),
         "G6" to listOf("long_press_scale"), "G7" to listOf("icon_swipe_distance"),
         "H14" to listOf("hide_system_status_bar"), "H15" to listOf("hide_system_navigation_bar"),
         "H26" to listOf("show_status_bar"), "H27" to listOf("status_bar_scrim"),

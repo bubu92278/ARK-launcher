@@ -138,9 +138,6 @@
     <string name="status_wifi_band_24">2,4</string>
     <string name="status_wifi_band_5">5</string>
     <string name="status_wifi_band_6">6</string>
-    <string name="lock_service_label">ARK-Launcher: bloqueo de pantalla</string>
-    <string name="lock_service_description">Solo se usa para bloquear la pantalla cuando tocas dos veces un espacio vacío de la pantalla de inicio. El servicio no lee el contenido de la pantalla ni recibe eventos de accesibilidad.</string>
-    <string name="double_tap_lock_needs_service">El bloqueo de pantalla necesita el permiso de accesibilidad — concédelo en Configuración ▸ Gestos</string>
     <string name="widget_picker_close">Cerrar selector de widgets</string>
     <string name="widget_picker_hint">Arrastra una vista previa a la pantalla de inicio o toca Agregar.</string>
     <string name="widget_picker_load_failed">No se pudieron cargar los widgets. Cierra el selector y vuelve a intentarlo.</string>

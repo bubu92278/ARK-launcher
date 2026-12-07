@@ -71,7 +71,6 @@ internal interface SettingsActions {
     fun setWeatherAppKey(key: String?)
     fun setPageSwitchSpeed(speed: String)
     fun setDesktopLocked(value: Boolean)
-    fun setDoubleTapToLock(value: Boolean)
     fun setLockSoundsEnabled(value: Boolean)
     fun setLockSound(slot: SoundSlot, uri: String)
     fun setLongPressScale(value: Float)

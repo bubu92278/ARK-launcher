@@ -212,9 +212,6 @@
     <string name="settings_hide_home_apps_desc">Las apps colocadas en la pantalla de inicio, en sus carpetas o en el dock salen de la lista. La búsqueda sigue encontrándolas.</string>
     <string name="settings_drawer_open_top">Abrir siempre al principio</string>
     <string name="settings_backup">Copia de seguridad</string>
-    <string name="settings_double_tap_lock">Tocar dos veces para bloquear la pantalla</string>
-    <string name="settings_double_tap_lock_grant">Conceder permiso de accesibilidad</string>
-    <string name="settings_double_tap_lock_grant_desc">El bloqueo necesita el servicio de accesibilidad, que solo se usa para bloquear la pantalla</string>
     <string name="settings_updates">Actualizaciones</string>
     <string name="settings_updates_check">Buscar actualizaciones</string>
     <string name="settings_updates_check_desc">Abre la página de versiones de GitHub en el navegador</string>

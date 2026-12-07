@@ -138,9 +138,6 @@
     <string name="status_wifi_band_24">2,4</string>
     <string name="status_wifi_band_5">5</string>
     <string name="status_wifi_band_6">6</string>
-    <string name="lock_service_label">ARK-Launcher: näytön lukitus</string>
-    <string name="lock_service_description">Käytetään ainoastaan näytön lukitsemiseen, kun kotinäytön tyhjää aluetta kaksoisnapautetaan. Palvelu ei lue näytön sisältöä eikä vastaanota esteettömyystapahtumia.</string>
-    <string name="double_tap_lock_needs_service">Näytön lukitus vaatii esteettömyysluvan — myönnä se kohdasta Asetukset ▸ Eleet</string>
     <string name="widget_picker_close">Sulje widgettivalitsin</string>
     <string name="widget_picker_hint">Vedä esikatselu kotinäytölle tai napauta Lisää.</string>
     <string name="widget_picker_load_failed">Widgettiluetteloa ei voitu ladata. Sulje valitsin ja yritä uudelleen.</string>

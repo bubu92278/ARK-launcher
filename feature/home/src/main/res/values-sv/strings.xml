@@ -138,9 +138,6 @@
     <string name="status_wifi_band_24">2,4</string>
     <string name="status_wifi_band_5">5</string>
     <string name="status_wifi_band_6">6</string>
-    <string name="lock_service_label">ARK-Launcher: skärmlås</string>
-    <string name="lock_service_description">Används endast för att låsa skärmen när du trycker två gånger på en tom yta på startskärmen. Tjänsten läser inte skärmens innehåll och tar inte emot tillgänglighetshändelser.</string>
-    <string name="double_tap_lock_needs_service">Skärmlåsning kräver tillgänglighetsbehörighet — ge den under Inställningar ▸ Rörelser</string>
     <string name="widget_picker_close">Stäng widgetväljaren</string>
     <string name="widget_picker_hint">Dra en förhandsgranskning till startskärmen eller tryck på Lägg till.</string>
     <string name="widget_picker_load_failed">Det gick inte att läsa in widgetar. Stäng väljaren och försök igen.</string>

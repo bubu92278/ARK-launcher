@@ -211,9 +211,6 @@ internal fun Workspace(
     onEmptyAreaMenu: (IntOffset, Boolean) -> Unit,
     /** Widgets keep an icon's side margin inside their cells ([widgetInset]); off they fill the span. */
     widgetEdgesAlignWithIcons: Boolean = false,
-    // Two clean taps on empty space within the platform double-tap timeout. The caller decides what
-    // (if anything) happens — Workspace only reports the gesture.
-    onEmptyAreaDoubleTap: () -> Unit = {},
     // Removes a widget-like row from the grid; [appWidgetId] is null for a built-in widget (no host id).
     onRemoveWidget: (rowId: Long, appWidgetId: Int?) -> Unit = { _, _ -> },
     // Tap a restored-widget placeholder to re-bind it; long-press to discard the placeholder row.
@@ -415,7 +412,6 @@ internal fun Workspace(
     // callbacks through rememberUpdatedState so a recomposition with a new lambda (a changed setting)
     // reaches it instead of the lambda captured at first composition.
     val currentEmptyAreaMenu by rememberUpdatedState(onEmptyAreaMenu)
-    val currentEmptyAreaDoubleTap by rememberUpdatedState(onEmptyAreaDoubleTap)
     val currentWidgetDrag by rememberUpdatedState(widgetDragController)
 
     val labelBlock = labelBlockHeight(
@@ -1058,16 +1054,10 @@ internal fun Workspace(
                         .pointerInput(Unit) {
                             // Still long-press on empty space opens settings. Times out a touch
                             // later than the icon long-press, so an icon pickup (which consumes the
-                            // pointer) always wins and suppresses this. The same detector also spots
-                            // clean empty-area taps for double-tap-to-lock: nothing is consumed and
-                            // nothing fires on a single tap, so every existing gesture is untouched.
-                            var lastTapUpMs = 0L
-                            var lastTapPos = Offset.Zero
-                            val doubleTapSlopPx = 48.dp.toPx()
+                            // This detector handles long-press only; normal taps remain untouched.
                             awaitEachGesture {
                                 val down = awaitFirstDown(requireUnconsumed = true)
                                 var resolved = false
-                                var tapUpMs = -1L
                                 val held = withTimeoutOrNull(
                                     viewConfiguration.longPressTimeoutMillis + 180L,
                                 ) {
@@ -1078,13 +1068,6 @@ internal fun Workspace(
                                             (change.position - down.position).getDistance() >
                                             viewConfiguration.touchSlop
                                         ) {
-                                            // A clean finger-up (unconsumed, within slop) completed a tap.
-                                            if (change != null && !change.pressed && !change.isConsumed &&
-                                                (change.position - down.position).getDistance() <=
-                                                viewConfiguration.touchSlop
-                                            ) {
-                                                tapUpMs = change.uptimeMillis
-                                            }
                                             resolved = true
                                         }
                                     }
@@ -1107,18 +1090,6 @@ internal fun Workspace(
                                         anchorPt.y > windowHeightPx * 0.45f,
                                     )
                                 }
-                                if (tapUpMs >= 0 && dragging == null && editingWidget == null && currentWidgetDrag.active == null) {
-                                    // Double-tap = previous tap's UP → this tap's DOWN within the
-                                    // platform timeout, close enough together on screen.
-                                    if (down.uptimeMillis - lastTapUpMs <= viewConfiguration.doubleTapTimeoutMillis &&
-                                        (down.position - lastTapPos).getDistance() <= doubleTapSlopPx
-                                    ) {
-                                        lastTapUpMs = 0L
-                                        currentEmptyAreaDoubleTap()
-                                    } else {
-                                        lastTapUpMs = tapUpMs
-                                        lastTapPos = down.position
-                                    }
                                 }
                             }
                         },

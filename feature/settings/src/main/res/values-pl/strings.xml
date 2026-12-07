@@ -215,9 +215,6 @@
     <string name="settings_hide_home_apps_desc">Aplikacje umieszczone na ekranie głównym, w jego folderach lub w docku znikają z listy. Wyszukiwanie nadal je znajduje.</string>
     <string name="settings_drawer_open_top">Zawsze otwieraj od góry</string>
     <string name="settings_backup">Kopia zapasowa</string>
-    <string name="settings_double_tap_lock">Dotknij dwukrotnie, aby zablokować ekran</string>
-    <string name="settings_double_tap_lock_grant">Przyznaj uprawnienie ułatwień dostępu</string>
-    <string name="settings_double_tap_lock_grant_desc">Blokowanie wymaga usługi ułatwień dostępu, używanej wyłącznie do blokowania ekranu</string>
     <string name="settings_updates">Aktualizacje</string>
     <string name="settings_updates_check">Sprawdź aktualizacje</string>
     <string name="settings_updates_check_desc">Otwiera stronę wydań na GitHubie w przeglądarce</string>

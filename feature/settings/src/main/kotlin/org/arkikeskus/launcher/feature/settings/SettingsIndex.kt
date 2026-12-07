@@ -218,8 +218,6 @@ internal object SettingsIndex {
             row("G2", c, R.string.settings_swipe_down_notif)
             row("G3", c, R.string.settings_folder_swipe_first_app, R.string.settings_folder_swipe_first_app_desc)
             row("G4", c, R.string.settings_left_edge)
-            row("G5", c, R.string.settings_double_tap_lock)
-            row("G5a", c, R.string.settings_double_tap_lock_grant, R.string.settings_double_tap_lock_grant_desc, fallback = "G5")
             row("G6", c, R.string.settings_long_press_delay, R.string.settings_long_press_delay_desc)
             row("G7", c, R.string.settings_icon_swipe_distance, R.string.settings_icon_swipe_distance_desc)
         }

@@ -212,9 +212,6 @@
     <string name="settings_hide_home_apps_desc">Les applis placées sur l\'écran d\'accueil, dans ses dossiers ou dans le dock quittent la liste. La recherche les trouve toujours.</string>
     <string name="settings_drawer_open_top">Toujours ouvrir en haut</string>
     <string name="settings_backup">Sauvegarde</string>
-    <string name="settings_double_tap_lock">Appuyer deux fois pour verrouiller l\'écran</string>
-    <string name="settings_double_tap_lock_grant">Accorder l\'autorisation d\'accessibilité</string>
-    <string name="settings_double_tap_lock_grant_desc">Le verrouillage nécessite le service d\'accessibilité, utilisé uniquement pour verrouiller l\'écran</string>
     <string name="settings_updates">Mises à jour</string>
     <string name="settings_updates_check">Rechercher des mises à jour</string>
     <string name="settings_updates_check_desc">Ouvre la page des versions sur GitHub dans votre navigateur</string>
