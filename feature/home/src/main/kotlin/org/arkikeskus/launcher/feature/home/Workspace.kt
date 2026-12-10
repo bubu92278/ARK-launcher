@@ -1092,7 +1092,7 @@ internal fun Workspace(
                                 }
                                 }
                             }
-                        },
+                        ,
                 ) {
                     // The page already has its final size in this measure pass. Its first frame
                     // must not wait for the pager's onSizeChanged to recompose the drag machinery.
