@@ -8,6 +8,7 @@ import android.os.Bundle
 import android.speech.RecognitionListener
 import android.speech.RecognizerIntent
 import android.speech.SpeechRecognizer
+import android.speech.tts.TextToSpeech
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
@@ -23,6 +24,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
+import java.util.Locale
 
 @Composable
 fun FunaVoiceScreen(
@@ -36,6 +38,38 @@ fun FunaVoiceScreen(
 
     var recognizedText by remember {
         mutableStateOf("")
+    }
+
+    var ttsReady by remember {
+        mutableStateOf(false)
+    }
+
+    val tts = remember(context) {
+        TextToSpeech(context) { status ->
+            ttsReady = status == TextToSpeech.SUCCESS
+        }
+    }
+
+    DisposableEffect(tts) {
+        onDispose {
+            tts.stop()
+            tts.shutdown()
+        }
+    }
+
+    LaunchedEffect(ttsReady) {
+        if (ttsReady) {
+            val result = tts.setLanguage(Locale("zu", "ZA"))
+
+            message = when (result) {
+                TextToSpeech.LANG_MISSING_DATA,
+                TextToSpeech.LANG_NOT_SUPPORTED ->
+                    "Izwi lesiZulu alitholakali kule divayisi."
+
+                else ->
+                    "FUNA isilungile. Cindezela inkinobho."
+            }
+        }
     }
 
     var hasPermission by remember {
@@ -71,7 +105,6 @@ fun FunaVoiceScreen(
         if (recognizer != null) {
             recognizer.setRecognitionListener(
                 object : RecognitionListener {
-
                     override fun onReadyForSpeech(params: Bundle?) {
                         message = "Ngikulalele..."
                     }
@@ -141,6 +174,17 @@ fun FunaVoiceScreen(
         }
     }
 
+    fun speakZulu(text: String) {
+        if (ttsReady) {
+            tts.speak(
+                text,
+                TextToSpeech.QUEUE_FLUSH,
+                null,
+                "FUNA_RESPONSE"
+            )
+        }
+    }
+
     fun startListening() {
         if (recognizer == null) {
             message = "Le divayisi ayinayo isevisi yokubona inkulumo."
@@ -200,6 +244,17 @@ fun FunaVoiceScreen(
             }
         ) {
             Text("FUNA - Khuluma")
+        }
+
+        Spacer(modifier = Modifier.height(12.dp))
+
+        Button(
+            enabled = ttsReady,
+            onClick = {
+                speakZulu("Sawubona! NginguFUNA. Ngilapha ukukusiza.")
+            }
+        ) {
+            Text("Hlola izwi likaFUNA")
         }
     }
 }
